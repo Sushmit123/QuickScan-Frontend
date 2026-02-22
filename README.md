@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # QuickScan POS – Frontend
 
 QuickScan POS is a smart webcam-based retail billing system.
@@ -25,3 +26,7 @@ Dynamic billing interface
 Revenue analytics dashboard
 
 Responsive UI
+=======
+# QuickScan-Frontend
+This is the QuickScan-frontend
+>>>>>>> 8d040ce87036b43e6c028d96dd29b82d73893d87
